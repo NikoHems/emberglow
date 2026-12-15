@@ -1,0 +1,58 @@
+name: Bug report
+description: Something in Emberglow is not working as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the panel
+        2. Drag Warmth to 1900K
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Emberglow version or commit
+      placeholder: 0.1.0, or the output of `git rev-parse --short HEAD`
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "15.2"
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model
+      placeholder: MacBook Air 13-inch, M2
+    validations:
+      required: true
+  - type: textarea
+    id: displays
+    attributes:
+      label: Displays
+      description: Which displays are connected and how (built-in, USB-C, HDMI, a dock).
+    validations:
+      required: true
+  - type: checkboxes
+    id: options
+    attributes:
+      label: Options that were on
+      options:
+        - label: Evening schedule
+        - label: Flicker-free dimming
+        - label: Reduce dithering
+        - label: Night Shift or True Tone (in System Settings)
